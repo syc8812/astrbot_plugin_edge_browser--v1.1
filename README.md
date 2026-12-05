@@ -1,0 +1,1 @@
+# astrbot_plugin_edge_browser--v1.1
